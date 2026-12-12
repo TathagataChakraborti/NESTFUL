@@ -2413,54 +2413,17 @@
         },
         "output_parser": "result.data[0].{param}",
         "output_parameters": {
-            "status": {
-                "type": "boolean",
-                "description": "Indicates the success or failure of the request."
-            },
-            "message": {
-                "type": "string",
-                "description": "Message providing additional information about the request."
-            },
-            "timestamp": {
+            "locationId": {
                 "type": "number",
-                "description": "Timestamp indicating when the response was generated."
+                "description": "Unique identifier for the location."
             },
-            "location": {
-                "type": "object",
-                "properties": {
-                    "locationId": {
-                        "type": "number",
-                        "description": "Unique identifier for the location."
-                    },
-                    "documentId": {
-                        "type": "string",
-                        "description": "Document ID associated with the location."
-                    },
-                    "propertyId": {
-                        "type": "number",
-                        "description": "Property ID associated with the location."
-                    },
-                    "localizedName": {
-                        "type": "string",
-                        "description": "Localized name of the location."
-                    },
-                    "placeType": {
-                        "type": "string",
-                        "description": "Type of place (e.g., CITY, TOWN)."
-                    },
-                    "latitude": {
-                        "type": "number",
-                        "description": "Latitude coordinates of the location."
-                    },
-                    "longitude": {
-                        "type": "number",
-                        "description": "Longitude coordinates of the location."
-                    },
-                    "isGeo": {
-                        "type": "boolean",
-                        "description": "Indicates if the location is geographically defined."
-                    }
-                }
+            "documentId": {
+                "type": "string",
+                "description": "Document ID associated with the location."
+            },
+            "propertyId": {
+                "type": "number",
+                "description": "Property ID associated with the location."
             }
         }
     },
