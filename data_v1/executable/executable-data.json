@@ -2063,7 +2063,7 @@
       {
         "name": "var_result",
         "arguments": {
-          "deaths": "$var2.stats.totalDeath$",
+          "deaths": "$var2.stats.totalDeaths$",
           "news": "$var3$"
         }
       }
@@ -2907,7 +2907,7 @@
         "name": "var_result",
         "arguments": {
           "balanceSheet": "$var1$",
-          "filings": "$var2.fillings.filingDate$"
+          "filings": "$var2.result.filingDate$"
         }
       }
     ]
