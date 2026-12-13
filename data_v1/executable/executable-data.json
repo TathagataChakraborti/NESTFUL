@@ -1765,7 +1765,7 @@
       {
         "name": "Tripadvisor_Search_Restaurants",
         "arguments": {
-          "locationId": "$var1.location.locationId$"
+          "locationId": "$var1.locationId$"
         },
         "label": "var2"
       },
@@ -1790,7 +1790,7 @@
       {
         "name": "Tripadvisor_Search_Restaurants",
         "arguments": {
-          "locationId": "$var1.location.locationId$"
+          "locationId": "$var1.locationId$"
         },
         "label": "var2"
       },
@@ -1822,7 +1822,7 @@
       {
         "name": "Tripadvisor_Search_Restaurants",
         "arguments": {
-          "locationId": "$var1.location.locationId$"
+          "locationId": "$var1.locationId$"
         },
         "label": "var2"
       },
@@ -1847,7 +1847,7 @@
       {
         "name": "Tripadvisor_Search_Restaurants",
         "arguments": {
-          "locationId": "$var1.location.locationId$"
+          "locationId": "$var1.locationId$"
         },
         "label": "var2"
       },
@@ -1905,7 +1905,7 @@
       {
         "name": "Tripadvisor_Search_Restaurants",
         "arguments": {
-          "locationId": "$var4.location.locationId$"
+          "locationId": "$var4.locationId$"
         },
         "label": "var5"
       },
@@ -1957,7 +1957,7 @@
       {
         "name": "Tripadvisor_Search_Restaurants",
         "arguments": {
-          "locationId": "$var4.location.locationId$"
+          "locationId": "$var4.locationId$"
         },
         "label": "var5"
       },
@@ -2063,7 +2063,7 @@
       {
         "name": "var_result",
         "arguments": {
-          "deaths": "$var2.stats.totalDeath$",
+          "deaths": "$var2.stats.totalDeaths$",
           "news": "$var3$"
         }
       }
@@ -2907,7 +2907,7 @@
         "name": "var_result",
         "arguments": {
           "balanceSheet": "$var1$",
-          "filings": "$var2.fillings.filingDate$"
+          "filings": "$var2.result.filingDate$"
         }
       }
     ]

@@ -2413,54 +2413,17 @@
         },
         "output_parser": "result.data[0].{param}",
         "output_parameters": {
-            "status": {
-                "type": "boolean",
-                "description": "Indicates the success or failure of the request."
-            },
-            "message": {
-                "type": "string",
-                "description": "Message providing additional information about the request."
-            },
-            "timestamp": {
+            "locationId": {
                 "type": "number",
-                "description": "Timestamp indicating when the response was generated."
+                "description": "Unique identifier for the location."
             },
-            "location": {
-                "type": "object",
-                "properties": {
-                    "locationId": {
-                        "type": "number",
-                        "description": "Unique identifier for the location."
-                    },
-                    "documentId": {
-                        "type": "string",
-                        "description": "Document ID associated with the location."
-                    },
-                    "propertyId": {
-                        "type": "number",
-                        "description": "Property ID associated with the location."
-                    },
-                    "localizedName": {
-                        "type": "string",
-                        "description": "Localized name of the location."
-                    },
-                    "placeType": {
-                        "type": "string",
-                        "description": "Type of place (e.g., CITY, TOWN)."
-                    },
-                    "latitude": {
-                        "type": "number",
-                        "description": "Latitude coordinates of the location."
-                    },
-                    "longitude": {
-                        "type": "number",
-                        "description": "Longitude coordinates of the location."
-                    },
-                    "isGeo": {
-                        "type": "boolean",
-                        "description": "Indicates if the location is geographically defined."
-                    }
-                }
+            "documentId": {
+                "type": "string",
+                "description": "Document ID associated with the location."
+            },
+            "propertyId": {
+                "type": "number",
+                "description": "Property ID associated with the location."
             }
         }
     },
@@ -2498,14 +2461,6 @@
                 "type": "string",
                 "description": "Name of the restaurant."
             },
-            "averageRating": {
-                "type": "number",
-                "description": "Average rating of the restaurant."
-            },
-            "userReviewCount": {
-                "type": "number",
-                "description": "Number of user reviews for the restaurant."
-            },
             "currentOpenStatusCategory": {
                 "type": "string",
                 "description": "Category indicating the current open status (e.g., OPEN, CLOSED)."
@@ -2537,14 +2492,6 @@
             "distanceTo": {
                 "type": "number",
                 "description": "Distance to the restaurant from the specified location, if available."
-            },
-            "awardInfo": {
-                "type": "string",
-                "description": "Information about any awards received by the restaurant."
-            },
-            "isLocalChefItem": {
-                "type": "boolean",
-                "description": "Indicates if the restaurant offers local chef specialty items."
             },
             "isPremium": {
                 "type": "boolean",
@@ -4249,22 +4196,34 @@
                 "required": true
             }
         },
-        "output_parser": "result.data.attributes.{param}",
+        "output_parser": "result.{param}",
         "output_parameters": {
             "company": {
                 "type": "object",
                 "properties": {
-                    "status": {
-                        "type": "number",
-                        "description": "Response status"
+                    "name": {
+                        "type": "string",
+                        "description": "Name of the company"
                     },
-                    "count": {
-                        "type": "number",
-                        "description": "Number of filings returned"
+                    "cik": {
+                        "type": "string",
+                        "description": "Central Index Key (CIK)"
+                    },
+                    "ticker": {
+                        "type": "string",
+                        "description": "Stock ticker symbol"
                     }
                 }
             },
-            "filings": {
+            "status": {
+                "type": "number",
+                "description": "Response status"
+            },
+            "count": {
+                "type": "number",
+                "description": "Number of filings returned"
+            },
+            "result": {
                 "type": "array",
                 "items": {
                     "type": "object",
@@ -4281,6 +4240,10 @@
                             "type": "string",
                             "description": "Date of the filing"
                         },
+                        "period": {
+                            "type": "string",
+                            "description": "Reporting period, for the filings that have one"
+                        },
                         "formType": {
                             "type": "string",
                             "description": "Type of form (e.g., 10-K, 10-Q, 144)"
@@ -4288,14 +4251,6 @@
                         "url": {
                             "type": "string",
                             "description": "URL to the filing"
-                        },
-                        "type": {
-                            "type": "string",
-                            "description": "Type of data (e.g., filings)"
-                        },
-                        "id": {
-                            "type": "string",
-                            "description": "Unique identifier for the filing"
                         }
                     }
                 }
